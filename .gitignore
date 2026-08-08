@@ -1,0 +1,7 @@
+# Python compiler files (Unnecessary cache)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code specific settings
+.vscode/
